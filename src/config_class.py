@@ -1,0 +1,53 @@
+from src.config import Configuration
+
+# CONFIG = Configuration(lr=1e-7,
+#                        dropout=0.3,
+#                        epochs=1,
+#                        batch_size=8,
+#                        validation_split=0.2,
+#                        validation_freq=5,
+#                        cuda=True,
+#                        num_channels=128,
+#                        num_iters=100,
+#                        num_eps=10,
+#                        num_jobs = 5,
+#                        temp_threshold=15,
+#                        update_threshold=0.6,
+#                        maxlen_of_queue=6400,
+#                        num_mcts_sims=10,
+#                        n_play_out=20,
+
+#                        cpuct=3,
+#                        checkpoint='.\\temp',
+#                        load_model=False,
+#                        load_folder_file=('.\\temp', 'checkpoint_13.pth.tar'),
+#                        num_iters_for_train_examples_history=128,
+#                        save_train_examples=False,
+#                        load_train_examples=False
+#                        )
+
+CONFIG = Configuration(lr=1e-5,
+                       dropout=0.3,
+                       epochs=3,
+                       batch_size=64,
+                       validation_split=0.2,
+                       validation_freq=5,
+                       cuda=True,
+                       num_channels=128,
+                       num_iters=1000,
+                       num_eps=10,
+                       num_jobs = 5,
+                       temp_threshold=15,
+                       update_threshold=0.6,
+                       maxlen_of_queue=6400,
+                       num_mcts_sims=10,
+                       n_play_out=100,
+
+                       cpuct=3,
+                       checkpoint='.\\temp',
+                       load_model=False,
+                       load_folder_file=('.\\temp', 'checkpoint_13.pth.tar'),
+                       num_iters_for_train_examples_history=1024,
+                       save_train_examples=False,
+                       load_train_examples=False
+                       )
